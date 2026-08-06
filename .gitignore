@@ -1,0 +1,11 @@
+#Archivos de compilación de PlatformIO
+ProyectoFinal/.pio/
+ProyectoFinal/build/
+ProyectoFinal/.vscode/
+*.bin
+*.elf
+*.map
+
+#Caché de Python y OpenCV
+__pycache__/
+*.pyc
